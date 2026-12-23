@@ -76,7 +76,7 @@ I built this tool to give candidates instant clarity, eliminate asymmetric infor
 ## Running Locally
 
 ### Prerequisites
-- [Node.js](https://nodejs.org/) (v18 or higher recommended)
+- [Node.js](https://nodejs.org/) (v20.19+ or v22.12+)
 - A [Google Gemini API Key](https://aistudio.google.com/app/apikey)
 
 ### 1. Clone the repository

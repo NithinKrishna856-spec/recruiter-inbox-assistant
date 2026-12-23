@@ -81,7 +81,7 @@ I built this tool to give candidates instant clarity, eliminate asymmetric infor
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/recruiter-inbox-assistant.git
+git clone https://github.com/NithinKrishna856-spec/recruiter-inbox-assistant.git
 cd recruiter-inbox-assistant
 ```
 
